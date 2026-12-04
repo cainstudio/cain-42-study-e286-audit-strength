@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e286-audit-strength-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e286-audit-strength-2026-11-25/",
+   "decision_id": "fd_f38c73b75b53424aaa8fb7cc",
+   "ip_flagged": 0,
+   "merkle_root": "9135a07774742a99063637cdfd115991901a900cd707fe7b032f093a7725bfe3",
+   "seal_label": "OMEGA-000000241",
+   "seal_number": 241,
+   "sealed_at": "2026-11-25T14:58:55Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e286_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e286.verify.v1\", \"checks\": 83, \"passed\": 83, \"failed\": [], \"verdict\": \"AUDIT_STRENGTH_SUPPORTED\"}"
+  }
+ }
+}
